@@ -191,3 +191,12 @@ This project is provided **"as is"**, without warranty of any kind, express or i
 **Made for the Creality K1C (2025) community** 🧡
 
 </div>
+
+## Source and licensing
+
+This repository contains a K1C (2025)-specific installer maintained separately from the application it installs.
+
+The installer clones [Mobileraker Companion](https://github.com/Clon1998/mobileraker_companion) at installation time. The upstream Mobileraker Companion project is licensed under the **MIT License**; see its [license](https://github.com/Clon1998/mobileraker_companion/blob/main/LICENSE). That license applies to the upstream Companion project and does not automatically apply to this repository's installer script.
+
+This repository currently has no LICENSE file. Therefore, no open-source license is granted for the original installer code in this repository. Third-party software retains its own copyright and license terms.
+
