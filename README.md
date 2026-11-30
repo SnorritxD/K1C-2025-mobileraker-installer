@@ -198,5 +198,5 @@ This repository contains a K1C (2025)-specific installer maintained separately f
 
 The installer clones [Mobileraker Companion](https://github.com/Clon1998/mobileraker_companion) at installation time. The upstream Mobileraker Companion project is licensed under the **MIT License**; see its [license](https://github.com/Clon1998/mobileraker_companion/blob/main/LICENSE). That license applies to the upstream Companion project and does not automatically apply to this repository's installer script.
 
-This repository currently has no LICENSE file. Therefore, no open-source license is granted for the original installer code in this repository. Third-party software retains its own copyright and license terms.
+Original installer and documentation files authored for this repository are licensed under the MIT License; see [LICENSE](LICENSE). The upstream Mobileraker Companion has its own MIT license, linked above; this repository's license does not relicense the Companion or any other third-party software.
 
