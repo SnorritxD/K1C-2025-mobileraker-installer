@@ -150,6 +150,8 @@ echo "Starting Mobileraker Companion..."
 sleep 3
 
 # Verification (ps -w prevents BusyBox from truncating process names)
+# BusyBox ps -w prevents process names from being truncated.
+# shellcheck disable=SC2009
 if ps -w | grep -v grep | grep -q "mobileraker"; then
     echo "================================================="
     echo " INSTALLATION SUCCESSFUL! (K1C 2025 Model)"
